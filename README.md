@@ -46,4 +46,4 @@ The firewall separates the campus network, outside network, and DMZ. The DMZ con
 
 ## Verification Status
 
-DHCP, VLAN gateway connectivity, wired connectivity, wireless association, wireless DHCP, and DMZ web-server access were tested successfully. The public web server was successfully opened by a dedicated DMZ test host. ASA Internet-to-DMZ port forwarding was not fully validated in Packet Tracer.
+DHCP, VLAN gateway connectivity, wired connectivity, wireless association, wireless DHCP, and DMZ web-server access were tested successfully. The public web server was successfully opened 
